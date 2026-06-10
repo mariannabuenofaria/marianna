@@ -1,0 +1,202 @@
+body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #FFFFFF; /* Fundo branco */
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #FCE4EC; /* Rosa claro para o cabeçalho */
+            color: #333;
+            padding: 25px 0;
+            text-align: center;
+            border-bottom: 2px solid #F8BBD0; /* Rosa um pouco mais escuro para a borda */
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.8em;
+            color: #E91E63; /* Rosa vibrante para o título principal */
+        }
+        header p {
+            font-size: 1.2em;
+            margin-top: 10px;
+            color: #555;
+        }
+        nav {
+            margin-top: 20px;
+        }
+        nav a {
+            color: #E91E63;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s ease;
+            padding: 8px 12px;
+            border-radius: 5px;
+        }
+        nav a:hover {
+            color: #FC8B9F;
+            background-color: rgba(255, 255, 255, 0.5);
+        }
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        .hero-section {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(to right, #FCE4EC, #F8BBD0); /* Gradiente rosa claro */
+            border-radius: 10px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .hero-section h2 {
+            font-size: 3em;
+            color: #E91E63;
+            margin-bottom: 15px;
+        }
+        .hero-section p {
+            font-size: 1.3em;
+            color: #444;
+            max-width: 800px;
+            margin: 0 auto 30px auto;
+        }
+        .btn-primary {
+            background-color: #E91E63; /* Rosa vibrante para botão */
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 1.1em;
+            font-weight: bold;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn-primary:hover {
+            background-color: #D81B60;
+            transform: translateY(-3px);
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2.5em;
+            color: #E91E63;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background-color: #F8BBD0;
+            margin: 10px auto 0 auto;
+            border-radius: 2px;
+        }
+        .flower-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        .flower-card {
+            background-color: #FFFFFF;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .flower-card:hover {
+            transform: translateY(-5px);
+        }
+        .flower-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-bottom: 1px solid #FCE4EC;
+        }
+        .flower-card h3 {
+            color: #F06292; /* Rosa médio para nomes de flores */
+            margin: 15px 0 10px;
+            font-size: 1.5em;
+        }
+        .flower-card p {
+            padding: 0 15px 15px;
+            color: #666;
+            font-size: 0.95em;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            display: -webkit-box;
+            -webkit-line-clamp: 3; /* Limita a 3 linhas */
+            -webkit-box-orient: vertical;
+        }
+        .flower-card .btn-details {
+            background-color: #F8BBD0;
+            color: #E91E63;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            margin-bottom: 15px;
+            transition: background-color 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .flower-card .btn-details:hover {
+            background-color: #F4A6B8;
+        }
+        .about-us {
+            background-color: #FCE4EC;
+            padding: 50px 20px;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 40px;
+        }
+        .about-us h2 {
+            color: #E91E63;
+            margin-bottom: 20px;
+        }
+        .about-us p {
+            max-width: 900px;
+            margin: 0 auto 20px auto;
+            color: #555;
+            font-size: 1.1em;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+            background-color: #FCE4EC; /* Rosa claro para o rodapé */
+            color: #333;
+            border-top: 2px solid #F8BBD0;
+            box-shadow: 0 -2px 4px rgba(0,0,0,0.05);
+        }
+        footer p {
+            margin: 5px 0;
+        }
+        .hidden {
+            display: none;
+        }
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+            .hero-section h2 {
+                font-size: 2.2em;
+            }
+            .hero-section p {
+                font-size: 1em;
+            }
+            .section-title {
+                font-size: 2em;
+            }
+            .flower-gallery {
+                grid-template-columns: 1fr;
+            }
+        }

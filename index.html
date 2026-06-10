@@ -1,0 +1,333 @@
+floricultura_html_pink = """
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Floricultura Encanto Floral</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #FFFFFF; /* Fundo branco */
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #FCE4EC; /* Rosa claro para o cabeçalho */
+            color: #333;
+            padding: 25px 0;
+            text-align: center;
+            border-bottom: 2px solid #F8BBD0; /* Rosa um pouco mais escuro para a borda */
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.8em;
+            color: #E91E63; /* Rosa vibrante para o título principal */
+        }
+        header p {
+            font-size: 1.2em;
+            margin-top: 10px;
+            color: #555;
+        }
+        nav {
+            margin-top: 20px;
+        }
+        nav a {
+            color: #E91E63;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s ease;
+            padding: 8px 12px;
+            border-radius: 5px;
+        }
+        nav a:hover {
+            color: #FC8B9F;
+            background-color: rgba(255, 255, 255, 0.5);
+        }
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        .hero-section {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(to right, #FCE4EC, #F8BBD0); /* Gradiente rosa claro */
+            border-radius: 10px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .hero-section h2 {
+            font-size: 3em;
+            color: #E91E63;
+            margin-bottom: 15px;
+        }
+        .hero-section p {
+            font-size: 1.3em;
+            color: #444;
+            max-width: 800px;
+            margin: 0 auto 30px auto;
+        }
+        .btn-primary {
+            background-color: #E91E63; /* Rosa vibrante para botão */
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 1.1em;
+            font-weight: bold;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn-primary:hover {
+            background-color: #D81B60;
+            transform: translateY(-3px);
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2.5em;
+            color: #E91E63;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background-color: #F8BBD0;
+            margin: 10px auto 0 auto;
+            border-radius: 2px;
+        }
+        .flower-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        .flower-card {
+            background-color: #FFFFFF;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .flower-card:hover {
+            transform: translateY(-5px);
+        }
+        .flower-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-bottom: 1px solid #FCE4EC;
+        }
+        .flower-card h3 {
+            color: #F06292; /* Rosa médio para nomes de flores */
+            margin: 15px 0 10px;
+            font-size: 1.5em;
+        }
+        .flower-card p {
+            padding: 0 15px 15px;
+            color: #666;
+            font-size: 0.95em;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            display: -webkit-box;
+            -webkit-line-clamp: 3; /* Limita a 3 linhas */
+            -webkit-box-orient: vertical;
+        }
+        .flower-card .btn-details {
+            background-color: #F8BBD0;
+            color: #E91E63;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            margin-bottom: 15px;
+            transition: background-color 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .flower-card .btn-details:hover {
+            background-color: #F4A6B8;
+        }
+        .about-us {
+            background-color: #FCE4EC;
+            padding: 50px 20px;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 40px;
+        }
+        .about-us h2 {
+            color: #E91E63;
+            margin-bottom: 20px;
+        }
+        .about-us p {
+            max-width: 900px;
+            margin: 0 auto 20px auto;
+            color: #555;
+            font-size: 1.1em;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+            background-color: #FCE4EC; /* Rosa claro para o rodapé */
+            color: #333;
+            border-top: 2px solid #F8BBD0;
+            box-shadow: 0 -2px 4px rgba(0,0,0,0.05);
+        }
+        footer p {
+            margin: 5px 0;
+        }
+        .hidden {
+            display: none;
+        }
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+            .hero-section h2 {
+                font-size: 2.2em;
+            }
+            .hero-section p {
+                font-size: 1em;
+            }
+            .section-title {
+                font-size: 2em;
+            }
+            .flower-gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Encanto Floral</h1>
+        <p>A beleza da natureza em cada flor.</p>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#flores">Nossas Flores</a>
+            <a href="#sobre">Sobre Nós</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <h2>Bem-vindo(a) ao Jardim dos Sonhos!</h2>
+            <p>Descubra a mais bela seleção de flores frescas e arranjos encantadores para todas as ocasiões. Deixe a natureza colorir seus momentos especiais.</p>
+            <a href="#flores" class="btn-primary">Ver Nossas Flores</a>
+        </section>
+
+        <div class="container">
+            <section id="flores">
+                <h2 class="section-title">Nossas Flores</h2>
+                <div class="flower-gallery">
+                    <div class="flower-card">
+                        <img src="https://via.placeholder.com/300x200/F8BBD0/555555?text=Rosas" alt="Rosas">
+                        <h3>Rosas</h3>
+                        <p id="rose-desc">As rosas são clássicas e expressam amor e paixão. Disponíveis em diversas cores e tamanhos, perfeitas para presentear ou decorar. <span class="hidden" id="rose-full-desc">Cuidamos para que cada rosa seja colhida no ponto certo, garantindo frescor e durabilidade excepcionais. Ideais para buquês, arranjos e jardins.</span></p>
+                        <button class="btn-details" data-target="rose">Ver Mais</button>
+                    </div>
+                    <div class="flower-card">
+                        <img src="https://via.placeholder.com/300x200/FCE4EC/555555?text=Lírios" alt="Lírios">
+                        <h3>Lírios</h3>
+                        <p id="lily-desc">Lírios simbolizam pureza e renovação. Com sua beleza majestosa, são ideais para ocasiões especiais e para alegrar qualquer ambiente. <span class="hidden" id="lily-full-desc">Nossos lírios são cultivados com carinho, resultando em flores grandes e perfumadas que encantam a todos. Ótimos para arranjos mais elaborados.</span></p>
+                        <button class="btn-details" data-target="lily">Ver Mais</button>
+                    </div>
+                    <div class="flower-card">
+                        <img src="https://via.placeholder.com/300x200/F8BBD0/555555?text=Orquídeas" alt="Orquídeas">
+                        <h3>Orquídeas</h3>
+                        <p id="orchid-desc">As orquídeas são sinônimo de elegância e sofisticação. Com uma variedade impressionante de formas e cores, são presentes que marcam. <span class="hidden" id="orchid-full-desc">Temos diversas espécies de orquídeas, desde as mais comuns até as mais raras, todas saudáveis e prontas para florescer em seu lar.</span></p>
+                        <button class="btn-details" data-target="orchid">Ver Mais</button>
+                    </div>
+                    <div class="flower-card">
+                        <img src="https://via.placeholder.com/300x200/FCE4EC/555555?text=Margaridas" alt="Margaridas">
+                        <h3>Margaridas</h3>
+                        <p id="daisy-desc">Margaridas são sinônimo de inocência e simplicidade. Suas pétalas brancas e centro amarelo trazem um toque de campo e alegria. <span class="hidden" id="daisy-full-desc">Perfeitas para buquês campestres e para decorar ambientes com leveza e frescor. Uma escolha clássica e sempre encantadora.</span></p>
+                        <button class="btn-details" data-target="daisy">Ver Mais</button>
+                    </div>
+                    <div class="flower-card">
+                        <img src="https://via.placeholder.com/300x200/F8BBD0/555555?text=Tulipas" alt="Tulipas">
+                        <h3>Tulipas</h3>
+                        <p id="tulip-desc">As tulipas, com sua elegância e variedade de cores vibrantes, simbolizam amor perfeito e prosperidade. Cada cor possui um significado especial. <span class="hidden" id="tulip-full-desc">Ideais para buquês modernos e para trazer um toque de sofisticação e cor ao seu ambiente. Dispomos de tulipas em várias tonalidades.</span></p>
+                        <button class="btn-details" data-target="tulip">Ver Mais</button>
+                    </div>
+                    <div class="flower-card">
+                        <img src="https://via.placeholder.com/300x200/FCE4EC/555555?text=Petúnias" alt="Petúnias">
+                        <h3>Petúnias</h3>
+                        <p id="petunia-desc">Petúnias são flores versáteis e coloridas, perfeitas para jardins, vasos e jardineiras, trazendo um espetáculo de tons. <span class="hidden" id="petunia-full-desc">Com sua floração abundante e variada, as petúnias são excelentes para colorir seu espaço exterior durante a primavera e o verão. Disponíveis em muitas cores.</span></p>
+                        <button class="btn-details" data-target="petunia">Ver Mais</button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="sobre" class="about-us">
+                <h2 class="section-title">Sobre Nós</h2>
+                <p>Na Encanto Floral, acreditamos que cada flor conta uma história. Desde 2005, dedicamo-nos a trazer as flores mais frescas e belas para os seus momentos mais importantes. Nosso compromisso é com a qualidade, o carinho e a satisfação de nossos clientes.</p>
+                <p>Trabalhamos com fornecedores locais e sustentáveis, garantindo que nossas flores não apenas embelezem, mas também respeitem o meio ambiente. Venha nos visitar e descubra o mundo de cores e aromas que preparamos para você!</p>
+            </section>
+
+            <section id="contato">
+                <h2 class="section-title">Entre em Contato</h2>
+                <p style="text-align: center; font-size: 1.1em;">Estamos localizados na Rua das Flores, 123 - Jardim Primavera, Cidade Encantada.</p>
+                <p style="text-align: center; font-size: 1.1em;">Telefone: (XX) XXXX-XXXX | E-mail: contato@encantofloral.com.br</p>
+                <div style="text-align: center; margin-top: 20px;">
+                    <a href="#" class="btn-primary" style="margin-right: 10px;">Enviar Mensagem</a>
+                    <a href="#" class="btn-primary">Nossas Redes Sociais</a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Encanto Floral. Todos os direitos reservados.</p>
+        <p>Feito com amor e muitas flores.</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const detailButtons = document.querySelectorAll('.btn-details');
+
+            detailButtons.forEach(button => {
+                button.addEventListener('click', (event) => {
+                    const targetId = event.target.dataset.target;
+                    const shortDesc = document.getElementById(targetId + '-desc');
+                    const fullDesc = document.getElementById(targetId + '-full-desc');
+
+                    // Encontrar o elemento <p> pai que contém a descrição curta e longa
+                    const parentP = shortDesc.closest('p');
+
+                    if (fullDesc.classList.contains('hidden')) {
+                        fullDesc.classList.remove('hidden');
+                        // Remover -webkit-line-clamp para exibir todo o texto
+                        parentP.style.webkitLineClamp = 'unset';
+                        event.target.textContent = 'Ver Menos';
+                    } else {
+                        fullDesc.classList.add('hidden');
+                        // Restabelecer -webkit-line-clamp para limitar o texto
+                        parentP.style.webkitLineClamp = '3';
+                        event.target.textContent = 'Ver Mais';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+"""
+
+from IPython.display import HTML
+
+# Exibe o HTML diretamente no notebook
+HTML(floricultura_html_pink)
